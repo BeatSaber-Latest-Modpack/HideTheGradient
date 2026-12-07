@@ -1,0 +1,4 @@
+<vertical horizontal-fit='PreferredSize' vertical-fit='PreferredSize' preferred-width='90'>
+  <bool-setting text='Hide Gradient Background' value='enabled' apply-on-change='true'
+                hover-hint='Hides the GradientBackground object in older environments'/>
+</vertical>

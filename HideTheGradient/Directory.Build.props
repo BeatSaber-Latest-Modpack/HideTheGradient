@@ -8,7 +8,7 @@
     <PluginName>HideTheGradient</PluginName>
     <Authors>TheBlackParrot</Authors>
     <Version>0.0.0</Version>
-    <GameVersion>1.40.6</GameVersion>
+    <GameVersion>1.46.0</GameVersion>
     <Description>Hides the GradientBackground environment object added into the older environments in newer versions of the game</Description>
     <ProjectSource>https://github.com/TheBlackParrot/HideTheGradient</ProjectSource>
     <ProjectHome>https://github.com/TheBlackParrot/HideTheGradient</ProjectHome>
@@ -19,6 +19,7 @@
   <ItemGroup>
     <DependsOn Include="BSIPA" Version="^4.3.6"/>
     <DependsOn Include="SiraUtil" Version="^3.2.1"/>
+    <DependsOn Include="BeatSaberMarkupLanguage" Version="^1.14.2"/>
   </ItemGroup>
   
   <PropertyGroup>
