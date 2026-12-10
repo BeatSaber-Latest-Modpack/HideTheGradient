@@ -7,8 +7,8 @@
     <PluginId>HideTheGradient</PluginId>
     <PluginName>HideTheGradient</PluginName>
     <Authors>TheBlackParrot</Authors>
-    <Version>0.0.0</Version>
-    <GameVersion>1.46.0</GameVersion>
+    <Version>0.0.0+modpack.1</Version>
+    <GameVersion>1.47.0</GameVersion>
     <Description>Hides the GradientBackground environment object added into the older environments in newer versions of the game</Description>
     <ProjectSource>https://github.com/TheBlackParrot/HideTheGradient</ProjectSource>
     <ProjectHome>https://github.com/TheBlackParrot/HideTheGradient</ProjectHome>
