@@ -20,6 +20,10 @@
     </ItemGroup>
 
     <ItemGroup>
+        <EmbeddedResource Include="UI\SettingsTab.bsml"/>
+    </ItemGroup>
+
+    <ItemGroup>
         <None Include="HideTheGradient.csproj.user" Condition="Exists('HideTheGradient.csproj.user')"/>
     </ItemGroup>
 
@@ -32,6 +36,10 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <Reference Include="BSML">
+            <HintPath>$(BeatSaberDir)\Plugins\BSML.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
         <Reference Include="HMRendering">
             <HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\HMRendering.dll</HintPath>
             <Private>false</Private>

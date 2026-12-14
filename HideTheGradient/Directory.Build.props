@@ -19,6 +19,7 @@
   <ItemGroup>
     <DependsOn Include="BSIPA" Version="^4.3.6"/>
     <DependsOn Include="SiraUtil" Version="^3.2.1"/>
+    <DependsOn Include="BeatSaberMarkupLanguage" Version="^1.14.2"/>
   </ItemGroup>
   
   <PropertyGroup>
